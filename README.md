@@ -4,6 +4,10 @@
 
 Columbia University | EECS E6893 - Big Data Analytics
 
+Saha Dev Shanmugam (ss7654), Eric Cheng (hc3645), and Yibo Yu (yy3614)
+
+Video Demo: https://youtu.be/x6cbJxCurtA
+
 ## Project Overview
 
 MetaSpot investigates whether AI-guided selective analysis can locate small breast cancer metastases under limited computational and tissue-review budgets.
